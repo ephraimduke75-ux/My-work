@@ -1,0 +1,248 @@
+/* ===== SIGNUP PAGE - PROFESSIONAL DESIGN ===== */
+.signup-page {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #FF6B00 0%, #FF9A3D 50%, #FFF1E6 100%);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.logo-circle sup {
+  font-size: 13px;
+  margin-top: -12px;
+  margin-left: 1px;
+}
+
+.form-box {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.logo-circle {
+  width: 65px;
+  height: 65px;
+  background: #FF6B00;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 auto 10px auto;
+}
+
+.form-box h2 {
+  margin: 5px 0;
+  font-size: 28px;
+  color: #1A1A1A;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.form-box label {
+  display: block;
+  text-align: left;
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+  margin: 12px 0 6px 0;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1.5px solid #E5E5E5;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-box input:focus {
+  border-color: #FF6B00;
+  box-shadow: 0 0 0 3px #FFE8D6;
+}
+
+.form-box button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  background: #FF6B00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #E55A00;
+}
+
+#welcome {
+  display: none;
+  margin-top: 15px;
+  background: #E8F5E9;
+  color: #2E7D32;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.login-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-text a {
+  color: #FF6B00;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.small-text {
+  font-size: 11px;
+  color: #999;
+  margin-top: 12px;
+}
+
+/* ===== WELCOME SCREEN ===== */
+.welcome-screen {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #FF6B00, #FF9A3D);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.welcome-card {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 30px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.welcome-emoji {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.welcome-card h2 {
+  font-size: 26px;
+  color: #1A1A1A;
+  margin: 5px 0;
+}
+
+.welcome-card p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.welcome-card button {
+  width: 100%;
+  padding: 15px;
+  background: #FF6B00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .desktop-search,
+  .desktop-nav {
+    display: none !important;
+  }
+
+  .mobile-search,
+  .mobile-menu {
+    display: flex !important;
+  }
+
+  .mobile-menu {
+    display: block !important;
+  }
+}
+
+@media (max-width: 639px) {
+  .responsive-header {
+    gap: 0.5rem;
+  }
+
+  .header-actions {
+    gap: 0.35rem;
+  }
+
+  .header-create,
+  .header-actions .header-settings {
+    display: none;
+  }
+
+  .header-actions > a {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 360px) {
+  .responsive-header {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .responsive-header > div:first-child {
+    font-size: 1.05rem;
+  }
+
+  .header-actions .font-medium {
+    display: none;
+  }
+
+  .header-create button {
+    max-width: 82px;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}

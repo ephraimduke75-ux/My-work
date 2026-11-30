@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Near & Now - Create Account</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="signup-page">
+
+  <div class="form-box">
+    <div class="logo-circle">N<sup>2</sup></div>
+    <h2>Near & Now</h2>
+    <p class="subtitle">Create your account to start ordering<br>all items delivered fast.</p>
+
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Full Name">
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" placeholder="Phone Number">
+
+    <label>Email Address</label>
+    <input type="email" id="email" placeholder="Email Address">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Create a strong password">
+
+    <button onclick="createAccount()">Create Account →</button>
+
+    <div id="welcome"></div>
+
+    <p class="login-text">Already get account? <a href="login.html">Login here</a></p>
+    <p class="small-text">By continuing, you agree to our Terms & Privacy Policy</p>
+  </div>
+
+    </div> <!-- this na end of your form-box -->
+
+  <!-- WELCOME SCREEN - e dey hidden at first -->
+  <div id="welcome-screen" class="welcome-screen">
+    <div class="welcome-card">
+      <div class="welcome-emoji">🎉</div>
+      <h2 id="welcome-name">Welcome</h2>
+      <p>Your <b>N²</b> account is ready.<br>Order anything from trusted vendors near you.</p>
+      <button onclick="goToSite()">Continue to Site →</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

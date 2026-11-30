@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Near and Now</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  
+  <body>
+    <!--  NAVBAR  -->
+    <header
+      class="bg-white shadow-md sticky top-0 z-50 border-b-4 border-orange-500"
+    >
+      <div class="responsive-header flex items-center justify-between gap-3 px-4 md:px-8 py-4">
+        <!-- Logo -->
+        <div class="text-xl md:text-2xl font-bold shrink-0">
+          <span class="text-orange-500">Near</span> &
+          <span class="text-black">Now</span>
+        </div>
+
+        <!-- Search Bar - For Computer Only -->
+        <div class="desktop-search hidden md:flex flex-1 max-w-md mx-4">
+          <input
+            type="text"
+            placeholder="Search for food, groceries..."
+            class="w-full bg-orange-50 border border-orange-200 rounded-full px-4 py-2 outline-none focus:border-orange-500 focus:bg-white"
+          />
+          <button
+            class="bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-full font-bold -ml-10"
+          >
+            Search
+          </button>
+        </div>
+
+        <!-- Links - For Computer Only -->
+        <nav class="desktop-nav hidden lg:flex gap-6 font-medium">
+          <a href="#" class="text-orange-500 border-b-2 border-orange-500 pb-1"
+            >Home</a
+          >
+          <a href="#" class="hover:text-orange-500">Food</a>
+          <a href="#" class="hover:text-orange-500">Groceries</a>
+          <a href="#" class="hover:text-orange-500">Shops</a>
+        </nav>
+
+        <!-- Right Side -->
+        <div class="header-actions flex items-center gap-2 md:gap-3 shrink-0">
+          <a href="#" class="font-medium hover:text-orange-500">Cart</a>
+          <a
+            href="#"
+            class="hidden sm:block bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-full font-bold text-sm md:text-base"
+            >Login</a
+          >
+          <a href="signup.html" class="header-create signup"><button>Create Account</button></a>
+          <a
+            href="settings.html"
+            class="header-settings bg-orange-100 hover:bg-orange-200 text-orange-700 px-3 py-2 rounded-full font-medium text-sm md:text-base"
+            >Settings</a
+          >
+        </div>
+      </div>
+
+      <!-- Search Bar - For Phone Only -->
+      <div class="mobile-search md:hidden px-4 pb-3 flex">
+        <input
+          type="text"
+          placeholder="Search for food, groceries..."
+          class="w-full bg-orange-50 border border-orange-200 rounded-full px-4 py-2 outline-none focus:border-orange-500 focus:bg-white"
+        />
+        <button
+          class="bg-orange-500 text-white px-4 py-2 rounded-full font-bold -ml-10"
+        >
+          Search
+        </button>
+      </div>
+
+      <!-- Mobile Menu - For Phone Only -->
+      <details class="mobile-menu md:hidden border-t border-orange-100">
+        <summary
+          class="px-4 py-3 font-bold cursor-pointer list-none bg-orange-50"
+        >
+          Menu - Click to open
+        </summary>
+        <nav class="flex flex-col gap-4 px-4 py-4 font-medium bg-white">
+          <a href="#" class="text-orange-500">Home</a>
+          <a href="#">Food</a>
+          <a href="#">Groceries</a>
+          <a href="#">Shops</a>
+          <a
+            href="#"
+            class="bg-orange-500 text-white text-center px-4 py-2 rounded-full"
+            >Login</a
+          >
+          <a href="#" class="hover:text-orange-500">Cart</a>
+          <a href="signup.html" class="text-orange-500">Create Account</a>
+          <a href="settings.html" class="hover:text-orange-500">Settings</a>
+        </nav>
+      </details>
+    </header>
+
+    
+
+    <!--  HERO SECTION -->
+    <section class="bg-orange-50 px-4 md:px-8 py-10 md:py-16">
+      <div
+        class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12"
+      >
+        <!-- Left Side - Text -->
+        <div class="flex-1 text-center md:text-left">
+          <p
+            class="inline-block bg-white text-orange-600 font-bold text-sm px-4 py-1 rounded-full border border-orange-200 mb-4"
+          >
+            Calabar's Collective Marketplace
+          </p>
+
+          <h1 class="text-4xl md:text-6xl font-black leading-tight mb-4">
+            Everything Near You, <span class="text-orange-500">Now Now.</span>
+          </h1>
+
+          <p class="text-gray-600 text-base md:text-lg mb-6">
+            Find clothes, portraits, video editing, perfume, wristwatch, food
+            and more - all from trusted vendors near you in Port Harcourt. See
+            price, see vendor, order sharp sharp.
+          </p>
+
+          <div
+            class="flex flex-col sm:flex-row gap-3 justify-center md:justify-start"
+          >
+            <a
+              href="#"
+              class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-bold text-center"
+              >Browse Products</a
+            >
+            <a
+              href="#"
+              class="bg-white border-2 border-orange-500 text-orange-600 px-6 py-3 rounded-full font-bold text-center"
+              >Become a Vendor</a
+            >
+          </div>
+
+          <!-- Small Trust Line -->
+          <div
+            class="flex gap-6 justify-center md:justify-start mt-6 text-sm font-medium"
+          >
+            <p><span class="font-bold text-lg">100+</span> Vendors</p>
+            <p><span class="font-bold text-lg">500+</span> Products</p>
+            <p><span class="font-bold text-lg">Fast</span> Delivery</p>
+          </div>
+        </div>
+
+        <!-- Right Side - Box to show wetin we get -->
+        <div
+          class="flex-1 w-full max-w-md bg-white rounded-2xl shadow-lg p-6 border-t-4 border-orange-500"
+        >
+          <h2 class="font-bold text-xl mb-4">
+            What are you looking for today?
+          </h2>
+          <div class="grid grid-cols-2 gap-3 text-center font-medium">
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Clothes</a
+            >
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Portraits</a
+            >
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Perfume</a
+            >
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Wristwatch</a
+            >
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Video Editing</a
+            >
+            <a
+              href="#"
+              class="bg-orange-50 hover:bg-orange-100 border border-orange-200 rounded-xl py-4"
+              >Food</a
+            >
+          </div>
+          <a href="#" class="block text-center text-orange-600 font-bold mt-4"
+            >See All Categories</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3: CATEGORIES -->
+    <section class="px-4 md:px-8 py-10 max-w-6xl mx-auto">
+      <h2 class="text-2xl md:text-3xl font-bold mb-2">Browse by Category</h2>
+      <p class="text-gray-600 mb-6">
+        Find wetin you need from vendors near you.
+      </p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Clothes</p>
+          <p class="text-sm text-gray-500">120 items</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Portraits</p>
+          <p class="text-sm text-gray-500">45 artists</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Perfume</p>
+          <p class="text-sm text-gray-500">80 items</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Wristwatch</p>
+          <p class="text-sm text-gray-500">60 items</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Video Editing</p>
+          <p class="text-sm text-gray-500">30 editors</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Food</p>
+          <p class="text-sm text-gray-500">90 shops</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">Groceries</p>
+          <p class="text-sm text-gray-500">70 shops</p>
+        </a>
+        <a
+          href="#"
+          class="bg-white border border-orange-200 hover:border-orange-500 rounded-xl p-4 text-center"
+        >
+          <p class="font-bold">All Categories</p>
+          <p class="text-sm text-gray-500">See everything</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- STEP 3B: PRODUCTS WITH PRICES -->
+    <section class="px-4 md:px-8 pb-12 max-w-6xl mx-auto">
+      <div class="flex justify-between items-center mb-6">
+        <h2 class="text-2xl md:text-3xl font-bold">Popular Near You</h2>
+        <a href="#" class="text-orange-600 font-bold text-sm md:text-base"
+          >See All</a
+        >
+      </div>
+
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5"
+      >
+        <!-- Product 1 - Yellow Shirt -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/Luxurious Designers Vintage Shirt.jpeg"
+              alt="Luxurious Designers Vintage Shirt"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Luxurious Designers Vintage Shirt</p>
+            <p class="text-sm text-gray-500">By Lush & Chic Clothing</p>
+            <p class="font-black text-lg mt-2">N12,000</p>
+            <a
+              href="lush-clothes.html"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 2 - Portrait -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/Frameless Portrait.webp"
+              alt="Custom Portrait Drawing"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Custom Portrait Drawing</p>
+            <p class="text-sm text-gray-500">By Black Art</p>
+            <p class="font-black text-lg mt-2">N45,000</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 3 - Perfume -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/sugar body mist.jpeg"
+              alt="Luxury Perfume 100ml"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Sugar Mallow Pink Cloud</p>
+            <p class="text-sm text-gray-500">By G & N Aesthetics</p>
+            <p class="font-black text-lg mt-2">N60,000</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 4 - Wristwatch -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/watch.png"
+              alt="Men Wristwatch - Black"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Men Wristwatch - Black</p>
+            <p class="text-sm text-gray-500">By Emma 4PF</p>
+            <p class="font-black text-lg mt-2">N40,000</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 5 - Video Editing -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/De Glamour World_ Stunning Visuals.png"
+              alt="Video Editing Service"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Graphics Design Services</p>
+            <p class="text-sm text-gray-500">By De Glamour Enterprise</p>
+            <p class="font-black text-lg mt-2">Negotiable</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 6 - Shawarma -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/shawarma.jpg"
+              alt="Chicken Shawarma"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Chicken Shawarma</p>
+            <p class="text-sm text-gray-500">By Tasty Spot</p>
+            <p class="font-black text-lg mt-2">N5,500</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 7 - Dress -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/summer dress.jpg"
+              alt="Ladies Summer Dress"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Ladies Summer Dress</p>
+            <p class="text-sm text-gray-500">By G &amp; N Aesthetics</p>
+            <p class="font-black text-lg mt-2">N18,000</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+
+        <!-- Product 8 - Digital Portrait -->
+        <div
+          class="bg-white border rounded-2xl overflow-hidden shadow-sm hover:shadow-md"
+        >
+          <div
+            class="h-64 bg-white flex items-center justify-center overflow-hidden p-2"
+          >
+            <img
+              src="images/hair.jpg"
+              alt=" hair styling"
+              class="max-h-full max-w-full object-contain"
+            />
+          </div>
+          <div class="p-4 border-t">
+            <p class="font-bold">Luxurious Hair Styling</p>
+            <p class="text-sm text-gray-500">By Par don Saloon</p>
+            <p class="font-black text-lg mt-2">Negotiable</p>
+            <a
+              href="#"
+              class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 rounded-full mt-3"
+              >View Product</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PRODUCTS END -->
+
+    <!-- STEP 4: HOW IT WORKS -->
+    <section class="px-4 md:px-8 py-12 bg-orange-50">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-center mb-2">
+          How It Works
+        </h2>
+        <p class="text-gray-600 text-center mb-8">
+          Simple for buyers and vendors. No wahala.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+          <div class="bg-white border rounded-2xl p-6 text-center">
+            <p
+              class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-black mx-auto mb-4"
+            >
+              1
+            </p>
+            <p class="font-bold text-lg mb-2">Find Wetin You Need</p>
+            <p class="text-gray-600 text-sm">
+              Browse categories, search for clothes, portraits, food, and more
+              from vendors near you.
+            </p>
+          </div>
+          <div class="bg-white border rounded-2xl p-6 text-center">
+            <p
+              class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-black mx-auto mb-4"
+            >
+              2
+            </p>
+            <p class="font-bold text-lg mb-2">Chat The Vendor</p>
+            <p class="text-gray-600 text-sm">
+              Click View Product, see price and details, then chat the vendor
+              directly on WhatsApp.
+            </p>
+          </div>
+          <div class="bg-white border rounded-2xl p-6 text-center">
+            <p
+              class="bg-orange-500 text-white w-10 h-10 rounded-full flex items-center justify-center font-black mx-auto mb-4"
+            >
+              3
+            </p>
+            <p class="font-bold text-lg mb-2">Pay & Collect</p>
+            <p class="text-gray-600 text-sm">
+              Agree on delivery or pickup. Pay vendor direct. No hidden charges.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- HOW IT WORKS END -->
+
+    <!-- VENDOR CTA -->
+    <section class="px-4 md:px-8 py-12 max-w-6xl mx-auto">
+      <div class="bg-black text-white rounded-3xl p-6 md:p-10 text-center">
+        <h2 class="text-2xl md:text-4xl font-black mb-3">Are You A Vendor?</h2>
+        <p class="text-gray-300 mb-6 max-w-xl mx-auto">
+          Join our collective marketplace. Put your clothes, portraits, food,
+          perfume and services where Calabar go see am.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a
+            href="#"
+            class="bg-orange-500 hover:bg-orange-600 text-white font-bold px-8 py-3 rounded-full"
+            >Become A Vendor</a
+          >
+          <a
+            href="#"
+            class="bg-white text-black font-bold px-8 py-3 rounded-full"
+            >Chat Us On WhatsApp</a
+          >
+        </div>
+        <p class="text-sm text-gray-400 mt-4">Free to join - No upfront fee</p>
+      </div>
+    </section>
+    <!-- VENDOR CTA END -->
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white px-4 md:px-8 py-10">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <p class="text-2xl font-black text-orange-500 mb-2">
+            CALABAR COLLECTIVE
+          </p>
+          <p class="text-gray-400 text-sm">
+            The collective marketplace for Calabar. Clothes, portraits, food,
+            perfume, wristwatch and services - all in one place.
+          </p>
+        </div>
+        <div>
+          <p class="font-bold mb-3">Quick Links</p>
+          <div class="flex flex-col gap-2 text-gray-400 text-sm">
+            <a href="#" class="hover:text-orange-500">Home</a>
+            <a href="#" class="hover:text-orange-500">Categories</a>
+            <a href="#" class="hover:text-orange-500">Popular Products</a>
+            <a href="#" class="hover:text-orange-500">Become A Vendor</a>
+          </div>
+        </div>
+        <div>
+          <p class="font-bold mb-3">Contact</p>
+          <p class="text-gray-400 text-sm">Calabar, Cross River State</p>
+          <p class="text-gray-400 text-sm mt-2">WhatsApp: 09044341041</p>
+          <p class="text-gray-400 text-sm">Email: ephraimduke75@gmail.com</p>
+        </div>
+      </div>
+      <div
+        class="max-w-6xl mx-auto border-t border-gray-800 mt-8 pt-6 text-center text-sm text-gray-500"
+      >
+        <p>© 2026 Cally Collective. All rights reserved.</p>
+      </div>
+    </footer>
+    <!-- FOOTER END -->
+
+   <script src="script.js"></script>
+  </body>
+</html>
